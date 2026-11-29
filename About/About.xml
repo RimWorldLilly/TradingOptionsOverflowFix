@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Trading Options Overflow Fix</name>
+  <packageId>lilly.tradingoptionsoverflowfix</packageId>
+  <author>Lilly</author>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>joseasoler.TradingOptions</packageId>
+      <displayName>Trading Options</displayName>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>joseasoler.TradingOptions</li>
+  </loadAfter>
+  <description>Prevents integer overflow in trader stock counts and trade inventory totals modified by Trading Options. Values that are negative after overflow or reach 2,000,000,000 are clamped to 2,000,000,000.
+
+Trading Options가 조정한 상인 재고 수량과 거래 재고 합계의 정수 오버플로우를 방지합니다. 음수로 오버플로우되거나 2,000,000,000 이상이 된 값은 2,000,000,000으로 보정합니다.</description>
+  <modVersion>1.0.0</modVersion>
+</ModMetaData>

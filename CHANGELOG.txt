@@ -1,0 +1,5 @@
+v1.0.0
+
+- Clamp Trading Options' generated trader stock counts after its wealth-scaling postfix and again at the stock-generation utility entry point.
+- Clamp trader-side inventory totals and trade-ship stock count accessors to 2,000,000,000 when values are negative or at/above the cap.
+- Add a .NET 10 build script.
